@@ -42,7 +42,7 @@
       "tp": "0.3096"
     }
   ],
-  "last_run_ms": 1796041856048,
+  "last_run_ms": 1796042757565,
   "open_trades": [],
   "pending_entries": [],
   "processed_signal_ids": [
@@ -989,7 +989,9 @@
     "LONG3:L1:FIGHTUSDT:1796040900000",
     "SHORT3:S1:FIGHTUSDT:1796040900000",
     "LONG3:L1:REUSDT:1796040900000",
-    "LONG3:L2:REUSDT:1796041800000"
+    "LONG3:L2:REUSDT:1796041800000",
+    "LONG3:L1:FIGHTUSDT:1796042700000",
+    "SHORT3:S1:FIGHTUSDT:1796042700000"
   ],
   "signal_shadow_closed": [
     {
@@ -40028,11 +40030,10 @@
       "strategy": "S1",
       "symbol": "FIGHTUSDT",
       "tp": 0.0156663
-    }
-  ],
-  "signal_shadow_open": [
+    },
     {
       "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "closed_at_ms": 1796042754521,
       "deadline_ms": 1796084100000,
       "detected_price": 0.017407,
       "last_checked_ms": 1796041800000,
@@ -40061,7 +40062,10 @@
       ],
       "max_hold_minutes": 720,
       "portfolio": "LONG3",
+      "shadow_close_reason": "TAKE_PROFIT",
       "shadow_entry_price": 0.017407,
+      "shadow_exit_price": 0.0191477,
+      "shadow_return_pct": 10.0,
       "side": "LONG",
       "signal_id": "LONG3:L1:FIGHTUSDT:1796040900000",
       "signal_time_ms": 1796040900000,
@@ -40072,6 +40076,7 @@
     },
     {
       "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "closed_at_ms": 1796042754521,
       "deadline_ms": 1796084100000,
       "detected_price": 0.28301,
       "last_checked_ms": 1796041800000,
@@ -40098,7 +40103,10 @@
       ],
       "max_hold_minutes": 720,
       "portfolio": "LONG3",
+      "shadow_close_reason": "STOP_LOSS",
       "shadow_entry_price": 0.28301,
+      "shadow_exit_price": 0.2688595,
+      "shadow_return_pct": -5.0,
       "side": "LONG",
       "signal_id": "LONG3:L1:REUSDT:1796040900000",
       "signal_time_ms": 1796040900000,
@@ -40109,6 +40117,7 @@
     },
     {
       "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "closed_at_ms": 1796042754521,
       "deadline_ms": 1796045400000,
       "detected_price": 0.28564,
       "last_checked_ms": 1796041800000,
@@ -40136,7 +40145,10 @@
       ],
       "max_hold_minutes": 60,
       "portfolio": "LONG3",
+      "shadow_close_reason": "STOP_LOSS",
       "shadow_entry_price": 0.28564,
+      "shadow_exit_price": 0.278499,
+      "shadow_return_pct": -2.5,
       "side": "LONG",
       "signal_id": "LONG3:L2:REUSDT:1796041800000",
       "signal_time_ms": 1796041800000,
@@ -40144,6 +40156,86 @@
       "strategy": "L2",
       "symbol": "REUSDT",
       "tp": 0.31420400000000004
+    }
+  ],
+  "signal_shadow_open": [
+    {
+      "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "deadline_ms": 1796085900000,
+      "detected_price": 0.018957,
+      "last_checked_ms": 1796042700000,
+      "market_snapshot": {
+        "alt_median_4h_pct": -0.2913886971857904,
+        "alt_positive_4h_pct": 37.52711496746204,
+        "btc_1h_pct": -0.3780838829583799,
+        "btc_24h_pct": 1.028,
+        "btc_4h_pct": -0.18419982319505257,
+        "btc_volatility_state": "NORMAL",
+        "eth_1h_pct": -0.32790436022550606,
+        "eth_24h_pct": 1.517,
+        "eth_4h_pct": 0.006036751744620261,
+        "eth_btc_relative_strength_24h_pct": 0.4889999999999999,
+        "market_regime": "NEUTRAL",
+        "regime_snapshot_time": "2026-11-30T09:52:07.745608+00:00",
+        "total3_24h_pct": null,
+        "total3_4h_pct": null,
+        "total3es_24h_pct": null,
+        "total3es_4h_pct": null
+      },
+      "matched_strategies": [
+        "L1",
+        "L2",
+        "S1"
+      ],
+      "max_hold_minutes": 720,
+      "portfolio": "LONG3",
+      "shadow_entry_price": 0.018957,
+      "side": "LONG",
+      "signal_id": "LONG3:L1:FIGHTUSDT:1796042700000",
+      "signal_time_ms": 1796042700000,
+      "sl": 0.01800915,
+      "strategy": "L1",
+      "symbol": "FIGHTUSDT",
+      "tp": 0.020852700000000002
+    },
+    {
+      "actual_execution": "SHADOW_ONLY",
+      "deadline_ms": 1796085900000,
+      "detected_price": 0.018957,
+      "last_checked_ms": 1796042700000,
+      "market_snapshot": {
+        "alt_median_4h_pct": -0.2913886971857904,
+        "alt_positive_4h_pct": 37.52711496746204,
+        "btc_1h_pct": -0.3780838829583799,
+        "btc_24h_pct": 1.028,
+        "btc_4h_pct": -0.18419982319505257,
+        "btc_volatility_state": "NORMAL",
+        "eth_1h_pct": -0.32790436022550606,
+        "eth_24h_pct": 1.517,
+        "eth_4h_pct": 0.006036751744620261,
+        "eth_btc_relative_strength_24h_pct": 0.4889999999999999,
+        "market_regime": "NEUTRAL",
+        "regime_snapshot_time": "2026-11-30T09:52:07.745608+00:00",
+        "total3_24h_pct": null,
+        "total3_4h_pct": null,
+        "total3es_24h_pct": null,
+        "total3es_4h_pct": null
+      },
+      "matched_strategies": [
+        "L1",
+        "L2",
+        "S1"
+      ],
+      "max_hold_minutes": 720,
+      "portfolio": "SHORT3",
+      "shadow_entry_price": 0.018957,
+      "side": "SHORT",
+      "signal_id": "SHORT3:S1:FIGHTUSDT:1796042700000",
+      "signal_time_ms": 1796042700000,
+      "sl": 0.01971528,
+      "strategy": "S1",
+      "symbol": "FIGHTUSDT",
+      "tp": 0.0170613
     }
   ],
   "spread_shadow_closed": [],
