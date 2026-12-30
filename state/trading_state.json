@@ -42,7 +42,7 @@
       "tp": "0.3096"
     }
   ],
-  "last_run_ms": 1798604157555,
+  "last_run_ms": 1798605060489,
   "open_trades": [],
   "pending_entries": [],
   "processed_signal_ids": [
@@ -1129,7 +1129,8 @@
     "SHORT3:S1:BANUSDT:1798602300000",
     "SHORT3:S2:JSTUSDT:1798602300000",
     "LONG3:L3:BANUSDT:1798603200000",
-    "SHORT3:S3:JSTUSDT:1798604100000"
+    "SHORT3:S3:JSTUSDT:1798604100000",
+    "LONG3:L1:BANANAUSDT:1798605000000"
   ],
   "signal_shadow_closed": [
     {
@@ -45872,11 +45873,10 @@
       "strategy": "L3",
       "symbol": "BANUSDT",
       "tp": 0.09824100000000001
-    }
-  ],
-  "signal_shadow_open": [
+    },
     {
       "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "closed_at_ms": 1798605056801,
       "deadline_ms": 1798638300000,
       "detected_price": 0.015929,
       "last_checked_ms": 1798604100000,
@@ -45903,7 +45903,10 @@
       ],
       "max_hold_minutes": 720,
       "portfolio": "LONG3",
+      "shadow_close_reason": "TAKE_PROFIT",
       "shadow_entry_price": 0.015929,
+      "shadow_exit_price": 0.0175219,
+      "shadow_return_pct": 10.0,
       "side": "LONG",
       "signal_id": "LONG3:L3:HOMEUSDT:1798595100000",
       "signal_time_ms": 1798595100000,
@@ -45914,6 +45917,7 @@
     },
     {
       "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "closed_at_ms": 1798605056801,
       "deadline_ms": 1798644600000,
       "detected_price": 0.08366,
       "last_checked_ms": 1798604100000,
@@ -45940,7 +45944,10 @@
       ],
       "max_hold_minutes": 720,
       "portfolio": "LONG3",
+      "shadow_close_reason": "TAKE_PROFIT",
       "shadow_entry_price": 0.08366,
+      "shadow_exit_price": 0.09202600000000001,
+      "shadow_return_pct": 10.000000000000012,
       "side": "LONG",
       "signal_id": "LONG3:L3:BANUSDT:1798601400000",
       "signal_time_ms": 1798601400000,
@@ -45950,10 +45957,54 @@
       "tp": 0.09202600000000001
     },
     {
-      "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "actual_execution": "SHADOW_ONLY",
+      "closed_at_ms": 1798605056801,
       "deadline_ms": 1798645500000,
       "detected_price": 0.08843,
       "last_checked_ms": 1798604100000,
+      "market_snapshot": {
+        "alt_median_4h_pct": 0.32867729668999424,
+        "alt_positive_4h_pct": 63.75545851528384,
+        "btc_1h_pct": -0.013925289781135941,
+        "btc_24h_pct": -2.057,
+        "btc_4h_pct": 0.11404217063037958,
+        "btc_volatility_state": "NORMAL",
+        "eth_1h_pct": 0.1303713312793997,
+        "eth_24h_pct": -2.494,
+        "eth_4h_pct": 0.4443923926268578,
+        "eth_btc_relative_strength_24h_pct": -0.4370000000000003,
+        "market_regime": "NEUTRAL",
+        "regime_snapshot_time": "2026-12-30T01:15:25.176581+00:00",
+        "total3_24h_pct": null,
+        "total3_4h_pct": null,
+        "total3es_24h_pct": null,
+        "total3es_4h_pct": null
+      },
+      "matched_strategies": [
+        "L1",
+        "S1"
+      ],
+      "max_hold_minutes": 720,
+      "portfolio": "SHORT3",
+      "shadow_close_reason": "STOP_LOSS",
+      "shadow_entry_price": 0.08843,
+      "shadow_exit_price": 0.0919672,
+      "shadow_return_pct": -4.0,
+      "side": "SHORT",
+      "signal_id": "SHORT3:S1:BANUSDT:1798602300000",
+      "signal_time_ms": 1798602300000,
+      "sl": 0.0919672,
+      "strategy": "S1",
+      "symbol": "BANUSDT",
+      "tp": 0.07958699999999999
+    }
+  ],
+  "signal_shadow_open": [
+    {
+      "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "deadline_ms": 1798645500000,
+      "detected_price": 0.08843,
+      "last_checked_ms": 1798605000000,
       "market_snapshot": {
         "alt_median_4h_pct": 0.32867729668999424,
         "alt_positive_4h_pct": 63.75545851528384,
@@ -45989,47 +46040,9 @@
     },
     {
       "actual_execution": "SHADOW_ONLY",
-      "deadline_ms": 1798645500000,
-      "detected_price": 0.08843,
-      "last_checked_ms": 1798604100000,
-      "market_snapshot": {
-        "alt_median_4h_pct": 0.32867729668999424,
-        "alt_positive_4h_pct": 63.75545851528384,
-        "btc_1h_pct": -0.013925289781135941,
-        "btc_24h_pct": -2.057,
-        "btc_4h_pct": 0.11404217063037958,
-        "btc_volatility_state": "NORMAL",
-        "eth_1h_pct": 0.1303713312793997,
-        "eth_24h_pct": -2.494,
-        "eth_4h_pct": 0.4443923926268578,
-        "eth_btc_relative_strength_24h_pct": -0.4370000000000003,
-        "market_regime": "NEUTRAL",
-        "regime_snapshot_time": "2026-12-30T01:15:25.176581+00:00",
-        "total3_24h_pct": null,
-        "total3_4h_pct": null,
-        "total3es_24h_pct": null,
-        "total3es_4h_pct": null
-      },
-      "matched_strategies": [
-        "L1",
-        "S1"
-      ],
-      "max_hold_minutes": 720,
-      "portfolio": "SHORT3",
-      "shadow_entry_price": 0.08843,
-      "side": "SHORT",
-      "signal_id": "SHORT3:S1:BANUSDT:1798602300000",
-      "signal_time_ms": 1798602300000,
-      "sl": 0.0919672,
-      "strategy": "S1",
-      "symbol": "BANUSDT",
-      "tp": 0.07958699999999999
-    },
-    {
-      "actual_execution": "SHADOW_ONLY",
       "deadline_ms": 1798616700000,
       "detected_price": 0.18749,
-      "last_checked_ms": 1798604100000,
+      "last_checked_ms": 1798605000000,
       "market_snapshot": {
         "alt_median_4h_pct": 0.32867729668999424,
         "alt_positive_4h_pct": 63.75545851528384,
@@ -46066,7 +46079,7 @@
       "actual_execution": "SHADOW_ONLY",
       "deadline_ms": 1798607700000,
       "detected_price": 0.18713,
-      "last_checked_ms": 1798604100000,
+      "last_checked_ms": 1798605000000,
       "market_snapshot": {
         "alt_median_4h_pct": 0.32867729668999424,
         "alt_positive_4h_pct": 63.75545851528384,
@@ -46098,6 +46111,44 @@
       "strategy": "S3",
       "symbol": "JSTUSDT",
       "tp": 0.16841699999999998
+    },
+    {
+      "actual_execution": "REJECT:DEMO_SYMBOL_UNSUPPORTED",
+      "deadline_ms": 1798648200000,
+      "detected_price": 4.77,
+      "last_checked_ms": 1798605000000,
+      "market_snapshot": {
+        "alt_median_4h_pct": 0.32867729668999424,
+        "alt_positive_4h_pct": 63.75545851528384,
+        "btc_1h_pct": -0.6014351486996583,
+        "btc_24h_pct": -2.589,
+        "btc_4h_pct": -0.28254112242478424,
+        "btc_volatility_state": "NORMAL",
+        "eth_1h_pct": -0.35439894456372745,
+        "eth_24h_pct": -2.612,
+        "eth_4h_pct": 0.0805424926602516,
+        "eth_btc_relative_strength_24h_pct": -0.02300000000000013,
+        "market_regime": "NEUTRAL",
+        "regime_snapshot_time": "2026-12-30T01:15:25.176581+00:00",
+        "total3_24h_pct": null,
+        "total3_4h_pct": null,
+        "total3es_24h_pct": null,
+        "total3es_4h_pct": null
+      },
+      "matched_strategies": [
+        "L1",
+        "L2"
+      ],
+      "max_hold_minutes": 720,
+      "portfolio": "LONG3",
+      "shadow_entry_price": 4.77,
+      "side": "LONG",
+      "signal_id": "LONG3:L1:BANANAUSDT:1798605000000",
+      "signal_time_ms": 1798605000000,
+      "sl": 4.531499999999999,
+      "strategy": "L1",
+      "symbol": "BANANAUSDT",
+      "tp": 5.247
     }
   ],
   "spread_shadow_closed": [],
